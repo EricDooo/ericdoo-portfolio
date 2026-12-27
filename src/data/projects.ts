@@ -36,6 +36,16 @@ export const projects: Project[] = [
     githubHref: 'https://github.com/EricDooo/seen-from-above',
   },
   {
+    title: 'Sounds of Light',
+    description:
+      'Turns the real flash patterns of lighthouses into music. Listen in to a stretch of coast, pick your own lights, or sail past them, then share the song or download it as MIDI. Runs entirely in the browser.',
+    tags: ['SvelteKit', 'TypeScript', 'Web Audio', 'OpenStreetMap'],
+    href: 'https://ericdoo.com/soundsoflight/',
+    external: true,
+    featured: true,
+    githubHref: 'https://github.com/EricDooo/sounds-of-light',
+  },
+  {
     title: 'RoomU',
     description:
       'A roommate-matching app with real-time chat and a swipe feature, built exclusively for students.',
