@@ -26,6 +26,16 @@ export const projects: Project[] = [
     githubHref: 'https://github.com/EricDooo/costco-pump',
   },
   {
+    title: 'Seen from Above',
+    description:
+      'Draw a shape and it finds a real building, castle, golf bunker, pool, or park that looks like it, then flies down to it on a satellite photo. Compares 300,000 outlines right in the browser, with no backend.',
+    tags: ['JavaScript', 'Web Workers', 'Canvas', 'OpenStreetMap'],
+    href: 'https://ericdoo.com/seenfromabove/',
+    external: true,
+    featured: true,
+    githubHref: 'https://github.com/EricDooo/seen-from-above',
+  },
+  {
     title: 'RoomU',
     description:
       'A roommate-matching app with real-time chat and a swipe feature, built exclusively for students.',
