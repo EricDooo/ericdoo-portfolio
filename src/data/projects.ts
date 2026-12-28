@@ -46,6 +46,15 @@ export const projects: Project[] = [
     githubHref: 'https://github.com/EricDooo/sounds-of-light',
   },
   {
+    title: 'Ropewalk',
+    description:
+      'A small C++ library that lets several people edit the same text at once, even offline, and always end up with the same result. Faster at live typing than four well-known libraries, with smaller saved files.',
+    tags: ['C++', 'CRDT', 'CMake', 'GitHub Actions'],
+    href: 'https://github.com/EricDooo/ropewalker',
+    external: true,
+    featured: true,
+  },
+  {
     title: 'RoomU',
     description:
       'A roommate-matching app with real-time chat and a swipe feature, built exclusively for students.',
